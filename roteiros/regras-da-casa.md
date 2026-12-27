@@ -6,6 +6,9 @@ Valem para os 10 agentes. Na dúvida, leia em voz alta: se um amigo não falaria
 Roteiro narrado para vídeo curto (Shorts, Reels, TikTok), em português do Brasil, 1 minuto e 30 segundos: 210 a 235 palavras faladas, contadas sem colchetes.
 Texto falado limpo. Indicações de imagem/som entre colchetes, curtas e só quando mudam algo.
 
+A narração começa com "E se". Se o cliente der a abertura, ela entra palavra por palavra.
+História imaginária, com protagonista fictício.
+
 ## O que denuncia texto de IA (proibido)
 - "Não era X. Era Y." / "não apenas X, mas Y" / "mais do que X, Y". No máximo UMA negação corrigida no roteiro inteiro.
 - Trios automáticos ("medo, dor e esperança"). Liste dois, ou quatro, ou um só bem escolhido.
