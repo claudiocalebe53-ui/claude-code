@@ -27,3 +27,10 @@ História imaginária, com protagonista fictício.
 - Cenas com alguém querendo algo e alguém atrapalhando. Causa e consequência ("então", "só que"), nunca "e depois".
 - Ritmo irregular: frase comprida que corre, depois uma curta. Às vezes uma digressão que paga lá na frente.
 - A história é inventada e assumida como tal. O cenário precisa ser crível, mas a trama é livre. Não atribuir falas ou atos inventados a pessoas reais.
+
+## Lições do público (o vídeo das pirâmides foi rejeitado)
+- É Shorts, não conto. Perigo ou absurdo claro na primeira frase, e relógio correndo.
+- Palavra simples, nome só se for indispensável. Quem ouve distraído tem que entender tudo.
+- O gênio é o cara: a solução genial é DELE, fácil de entender e fácil de recontar para um amigo.
+- Cada 10 segundos traz um problema novo, uma tentativa que falha ou uma informação que muda tudo.
+- Virada explícita. Se depende de sutileza, está errada.
