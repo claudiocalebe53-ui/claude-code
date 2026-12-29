@@ -1,12 +1,12 @@
 # E se o cara mais inteligente do mundo estivesse no Titanic?
 
-E se o cara mais inteligente do mundo estivesse no Titanic? Alguém grita que tem um iceberg na frente, o piloto vira o leme, e ele desvira.
+E se o cara mais inteligente do mundo estivesse no Titanic? Alguém grita que tem iceberg na frente, o piloto vira o leme, e ele desvira.
 
 "Vai reto!"
 
-Acham que ele pirou. Só que não dá mais tempo de desviar. Se virar, o gelo rasga a lateral, e o Titanic afunda. De frente, amassa só o bico, que nem carro.
+Acham que ele pirou. Só que não dá mais tempo: se virar, o gelo rasga a lateral, e o Titanic afunda. De frente, amassa só o bico, que nem carro.
 
-De tarde, quando avisaram do gelo, ele pediu pra irem devagar. Riram dele. Então ele tirou todo mundo que dormia lá na ponta.
+De tarde, quando avisaram do gelo, ele pediu pra irem devagar. Riram dele. Então ele tirou quem dormia lá na ponta.
 
 O capitão berra pra virar. Ele se agarra no leme e não solta.
 
