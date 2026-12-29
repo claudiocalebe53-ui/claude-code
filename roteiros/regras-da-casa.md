@@ -3,7 +3,7 @@
 Valem para os 10 agentes. Na dúvida, leia em voz alta: se um amigo não falaria assim num bar, reescreva.
 
 ## Formato
-Roteiro narrado para vídeo curto (Shorts, Reels, TikTok), em português do Brasil, 1 minuto e 30 segundos: 210 a 235 palavras faladas, contadas sem colchetes.
+Roteiro narrado para vídeo curto (Shorts, Reels, TikTok), em português do Brasil. A duração vem do briefing de cada projeto: 35 a 50 segundos = 95 a 130 palavras faladas; 1min30 = 210 a 235. Conte sem colchetes.
 Texto falado limpo. Indicações de imagem/som entre colchetes, curtas e só quando mudam algo.
 
 A narração começa com "E se". Se o cliente der a abertura, ela entra palavra por palavra.
