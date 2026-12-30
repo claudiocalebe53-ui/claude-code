@@ -34,3 +34,10 @@ História imaginária, com protagonista fictício.
 - O gênio é o cara: a solução genial é DELE, fácil de entender e fácil de recontar para um amigo.
 - Cada 10 segundos traz um problema novo, uma tentativa que falha ou uma informação que muda tudo.
 - Virada explícita. Se depende de sutileza, está errada.
+
+## Pedido do cliente depois do Titanic
+- Começo: a primeira ação dele tem que parecer loucura ou crime.
+- Plano: a sacada vira do avesso o que todo mundo acha que sabe.
+- Emoção e ação: mostrar o que a pessoa vê e ouve na hora; explicação em no máximo três frases curtas.
+- Linguagem: se der para imaginar um amigo contando isso aos berros, está certo.
+- Não repetir final já usado (preso injustamente, ninguém lembra, dívida paga).
