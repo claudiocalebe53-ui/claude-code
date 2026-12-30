@@ -4,13 +4,16 @@
 **Uso:** guia de ritmo, movimento e som para o próximo vídeo (golpes com inteligência artificial).
 **Regra:** copiar o jeito de editar, nunca as cores, a fonte, os desenhos ou os textos dele.
 
-## Minha identidade (FALTA PREENCHER)
-- Cor de fundo: ______
-- Cor de destaque: ______
-- Cor do texto: ______
-- Fonte: ______
+## Minha identidade
+Amostra: `identidade-visual.png`
+- Fundo: preto quente `#120E0D`
+- Texto: branco creme `#F6F0E4`
+- Destaque: amarelo alerta `#FFC233`, para números, valores e abertura de cada caso (com texto preto em cima)
+- Perigo: vermelho `#D9302C`, só na hora em que o golpe é revelado, em letra grande e grossa
+- Fonte: Archivo (gratuita, licença aberta). Ideia principal bem grossa, complemento fino e inclinado
+- Caso 2 (a menina): só preto e creme, sem amarelo nem vermelho
 
-Não usar o azul nem a fonte do vídeo de referência no lugar destes campos.
+Não usar o azul nem a fonte do vídeo de referência.
 
 ## 1. Ritmo
 - 93 cenas em 8min35s pela REA Video: uma mudança a cada 5 ou 6 segundos, em média.
