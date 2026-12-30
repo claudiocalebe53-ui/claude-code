@@ -10,9 +10,9 @@ O ponteiro começa a subir. Alarme, gritaria, o chão tremendo. O chefe voa no b
 
 "Esse botão é a bomba."
 
-Se apertar, descem duzentos freios de uma vez. Só que ali todo freio acelera antes de segurar. Um, o reator aguenta. Duzentos, explode.
+Apertou, descem duzentos freios juntos. Só que ali todo freio acelera antes de segurar. Um, o reator aguenta. Duzentos, explode.
 
-O chefe se joga no chão pra emendar o fio. O cara desce um freio. O ponteiro sobe. Desce outro. Sobe menos.
+O chefe se joga no chão pra emendar o fio. O cara desce um freio, e o ponteiro sobe. Desce outro, sobe menos.
 
 O chefe emenda o fio e levanta a mão pra apertar. Terceiro freio. O ponteiro cai.
 

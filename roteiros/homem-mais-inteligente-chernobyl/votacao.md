@@ -12,4 +12,4 @@
 | Cara de IA | 8 | 6,5 |
 | Fatos | 7 | 5 |
 
-O botão venceu por 10 a 0. Na releitura, scroll, clareza, tensão e lógica deram 9.
+O botão venceu por 10 a 0. Na releitura, scroll, clareza, tensão, lógica e cara de IA deram 9.
