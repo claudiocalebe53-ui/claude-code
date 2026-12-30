@@ -45,7 +45,7 @@ Não usar o azul nem a fonte do vídeo de referência.
 - Clique bem baixinho: quando um cartão, item ou etiqueta aparece.
 - Som próprio da cena: o peixe que pula em 6:33, os insetos fugindo em 5:17.
 - Trechos só de fala: quase sem efeito.
-- Música: não encontrei música clara. Falta confirmar de ouvido.
+- Música: em dúvida. A REA Video indica música de fundo, a confirmar. Na minha medição não apareceu música clara. Se existir, é bem baixa e os cortes não seguem a batida. Falta confirmar de ouvido.
 
 ## 5. Como aplicar no vídeo dos golpes
 | Parte | O que usar |
